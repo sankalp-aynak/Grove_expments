@@ -1,0 +1,53 @@
+# Prerequisites
+*.d
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib 
+*.dll
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Various build files
+EPII_CM55M_APP_S/obj_*/**
+we2_image_gen_local/output_*/**
+we2_image_gen_local/Images*.txt
+*.elf
+*.map
+*.img
+
+.vscode/
+
+*.bin
+*.a
+EPII_CM55M_APP_S/prebuilt_libs/gnu/lib_cmsis_nn_7_0_0.a
+EPII_CM55M_APP_S/prebuilt_libs/gnu/libcommon.a
+EPII_CM55M_APP_S/prebuilt_libs/gnu/libtflmtag2412_u55tag2411_cmsisnn_gnu.a
+EPII_CM55M_APP_S/prebuilt_libs/gnu/libtrustzone_cfg.a
+we2_image_gen_local/secureboot_tool/sb_content_cert.log
+we2_image_gen_local/secureboot_tool/cert/ICVSBContent_Cert.txt
+we2_image_gen_local/secureboot_tool/cert/ICVSBContent.crt
+model_zoo/blaze_face_detection/blaze_face_int8_v2_vela.tflite
+faces_encoded.pickle
